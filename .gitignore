@@ -6,9 +6,28 @@
 # Dependencies
 node_modules/
 
-# Data and logs
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+env/
+
+# Machine learning models
+*.pkl
+*.joblib
+*.h5
+
+# Data (only if not required for submission)
 data/
+
+# Logs
 logs/
+*.log
+npm-debug.log*
+yarn-error.log*
 
 # OS files
 .DS_Store
@@ -24,7 +43,6 @@ build/
 
 # Temporary files
 *.tmp
-*.log
 .cache/
 
 # OS-specific
